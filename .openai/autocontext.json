@@ -1,0 +1,6 @@
+{
+  "autoLoad": [
+    "KOLA_Project_Handover_Summary_v2.md",
+    ".openai/context-brad.md"
+  ]
+}
