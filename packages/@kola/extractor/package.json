@@ -6,10 +6,11 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc -b",
+    "pretest": "pnpm --filter @kola/types run build",
+    "build": "pnpm --filter @kola/types run build && tsc -b",
     "clean": "rimraf dist tsconfig.tsbuildinfo",
     "lint": "echo \"(add eslint later)\"",
-    "test": "echo \"(add vitest/jest later)\""
+    "test": "pnpm run build && node ../../../scripts/extractor-smoke.mjs"
   },
   "dependencies": {
     "@kola/types": "workspace:*"
